@@ -56,19 +56,19 @@ The project uses MySQL to store student and department information.
 
 ## 🚀 Live Demo
 
-[Click Here to View Live Project](https://students-project.infinityfree.me)
+[Click Here to View Live Project](https://studentms-laravel.likesyou.org/login)
 
 ## 🔐 Demo Login Credentials
 
-- **Email:** YOUR_DEMO_EMAIL
-- **Password:** YOUR_DEMO_PASSWORD
+- **Email:** priya@gmail.com
+- **Password:** 12345678
 
 ## Installation and Setup
 
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Nandini2003-tech/student-management-system-laravel.git
+   git clone https://github.com/Nandini2003-tech/student-management-system-laravel
    ```
 
 2. Open the project directory:
