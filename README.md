@@ -2,6 +2,16 @@
 
 A Student Management System developed using Laravel 12, PHP and MySQL to manage student records through a user-friendly web interface.
 
+## 🚀 Live Demo
+
+[Click Here to View Live Project](https://studentms-laravel.likesyou.org/login)
+
+## 🔐 Demo Login Credentials
+
+- **Email:** priya@gmail.com
+- **Password:** 12345678
+
+
 ## Project Overview
 
 This project is designed to manage student information efficiently. Users can register and log in to access the dashboard, manage student records and view student details.
@@ -54,14 +64,6 @@ The project uses MySQL to store student and department information.
 - Students Table
 - Departments Table
 
-## 🚀 Live Demo
-
-[Click Here to View Live Project](https://studentms-laravel.likesyou.org/login)
-
-## 🔐 Demo Login Credentials
-
-- **Email:** priya@gmail.com
-- **Password:** 12345678
 
 ## Installation and Setup
 
