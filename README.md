@@ -8,7 +8,7 @@ A Student Management System developed using Laravel 12, PHP and MySQL to manage 
 
 ## 🔐 Demo Login Credentials
 
-- **Email:** priya@gmail.com
+- **Email:** priya123@gmail.com
 - **Password:** 12345678
 
 
