@@ -54,6 +54,15 @@ The project uses MySQL to store student and department information.
 - Students Table
 - Departments Table
 
+## 🚀 Live Demo
+
+[Click Here to View Live Project](https://students-project.infinityfree.me)
+
+## 🔐 Demo Login Credentials
+
+- **Email:** YOUR_DEMO_EMAIL
+- **Password:** YOUR_DEMO_PASSWORD
+
 ## Installation and Setup
 
 1. Clone the repository:
