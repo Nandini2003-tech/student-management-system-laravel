@@ -68,7 +68,7 @@ The project uses MySQL to store student and department information.
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Nandini2003-tech/student-management-system-laravel
+   git clone https://github.com/Nandini2003-tech/student-management-system-laravel.git
    ```
 
 2. Open the project directory:
